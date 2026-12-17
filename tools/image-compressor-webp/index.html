@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Image compressor and WebP converter — Smart Web Funnels Tools</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../../assets/css/tools.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="../../index.html">Smart Web Funnels Tools</a>
+			<nav>
+				<a href="../../index.html">All tools</a>
+				<a class="live" href="https://smartwebfunnels.com/tools/image-compressor-webp/" target="_blank" rel="noopener">Live preview</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="hero">
+		<div class="wrap">
+			<span class="tag">Speed</span>
+			<h1>Image compressor and WebP converter</h1>
+			<p>Make website images smaller without uploading them anywhere. Processing stays in your browser.</p>
+		</div>
+	</section>
+
+	<section class="pad tool-sec">
+		<div class="wrap">
+			<div class="tool" data-tool="image">
+				<form class="tool-in" onsubmit="return false">
+					<h2 class="tool-h"><span>1</span> Add your images</h2>
+					<label class="drop">
+						<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+						<span><b>Drop images here or click to choose</b><small>JPG, PNG or WebP. Up to 20 at a time.</small></span>
+						<input type="file" name="files" accept="image/png,image/jpeg,image/webp" multiple>
+					</label>
+					<h2 class="tool-h"><span>2</span> Pick your settings</h2>
+					<div class="tool-row">
+						<label>Maximum width
+							<select name="width">
+								<option value="2000">2000 px, banners</option>
+								<option value="1600" selected>1600 px, most pages</option>
+								<option value="1200">1200 px, blog images</option>
+								<option value="800">800 px, thumbnails</option>
+							</select>
+						</label>
+						<label>Quality
+							<select name="quality">
+								<option value="0.9">High</option>
+								<option value="0.8" selected>Balanced</option>
+								<option value="0.65">Smallest file</option>
+							</select>
+						</label>
+					</div>
+					<p class="tool-fine">Images are processed in your browser and never uploaded. Animated images become a single frame.</p>
+				</form>
+				<div class="tool-out">
+					<h2 class="tool-h"><span>3</span> Download smaller images</h2>
+					<p class="img-total" data-total hidden></p>
+					<ul class="files" data-files aria-live="polite"><li class="empty">Your compressed images will appear here.</li></ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="site-footer">
+		<div class="wrap">Working logic from <a href="https://smartwebfunnels.com/">smartwebfunnels.com</a> · <a href="https://smartwebfunnels.com/tools/image-compressor-webp/">Open live tool</a></div>
+	</footer>
+	<script src="../../assets/js/tools-design.js"></script>
+</body>
+</html>

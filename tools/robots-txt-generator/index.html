@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Robots.txt generator — Smart Web Funnels Tools</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../../assets/css/tools.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="../../index.html">Smart Web Funnels Tools</a>
+			<nav>
+				<a href="../../index.html">All tools</a>
+				<a class="live" href="https://smartwebfunnels.com/tools/robots-txt-generator/" target="_blank" rel="noopener">Live preview</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="hero">
+		<div class="wrap">
+			<span class="tag">AI and SEO</span>
+			<h1>Robots.txt generator for AI crawlers</h1>
+			<p>Build a robots.txt file and choose which AI crawlers can read your site. Includes WordPress rules and your sitemap line.</p>
+		</div>
+	</section>
+
+	<section class="pad tool-sec">
+		<div class="wrap">
+			<div class="tool" data-tool="robots">
+				<form class="tool-in" onsubmit="return false">
+					<h2 class="tool-h"><span>1</span> Your website</h2>
+					<label class="tool-check"><input type="checkbox" name="wp" checked> My site runs on WordPress</label>
+					<label>Sitemap address<input name="sitemap" type="url" placeholder="https://example.com.au/sitemap_index.xml"></label>
+					<h2 class="tool-h"><span>2</span> AI crawlers to block</h2>
+					<div class="bot-grid">
+						<label class="bot"><input type="checkbox" name="bot" value="GPTBot"><span><b>GPTBot</b><small>OpenAI training</small></span></label>
+						<label class="bot"><input type="checkbox" name="bot" value="OAI-SearchBot"><span><b>OAI-SearchBot</b><small>ChatGPT search</small></span></label>
+						<label class="bot"><input type="checkbox" name="bot" value="ClaudeBot"><span><b>ClaudeBot</b><small>Anthropic training</small></span></label>
+						<label class="bot"><input type="checkbox" name="bot" value="Claude-SearchBot"><span><b>Claude-SearchBot</b><small>Claude search</small></span></label>
+						<label class="bot"><input type="checkbox" name="bot" value="PerplexityBot"><span><b>PerplexityBot</b><small>Perplexity search</small></span></label>
+						<label class="bot"><input type="checkbox" name="bot" value="Google-Extended"><span><b>Google-Extended</b><small>Gemini training</small></span></label>
+						<label class="bot"><input type="checkbox" name="bot" value="Applebot-Extended"><span><b>Applebot-Extended</b><small>Apple AI training</small></span></label>
+						<label class="bot"><input type="checkbox" name="bot" value="CCBot"><span><b>CCBot</b><small>Common Crawl</small></span></label>
+						<label class="bot"><input type="checkbox" name="bot" value="Bytespider"><span><b>Bytespider</b><small>ByteDance</small></span></label>
+					</div>
+					<p class="tool-fine">Blocking a search crawler such as OAI-SearchBot can stop your business appearing in that tool's answers.</p>
+				</form>
+				<div class="tool-out">
+					<h2 class="tool-h"><span>3</span> Copy your file</h2>
+					<div class="code">
+						<div class="code-bar"><span>robots.txt</span><button type="button" class="tool-btn" data-copy>Copy file</button></div>
+						<pre tabindex="0"><code data-out></code></pre>
+					</div>
+					<p class="tool-fine">Save it as robots.txt in the top folder of your website. robots.txt is a request, not a security control.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="site-footer">
+		<div class="wrap">Working logic from <a href="https://smartwebfunnels.com/">smartwebfunnels.com</a> · <a href="https://smartwebfunnels.com/tools/robots-txt-generator/">Open live tool</a></div>
+	</footer>
+	<script src="../../assets/js/tools.js"></script>
+</body>
+</html>

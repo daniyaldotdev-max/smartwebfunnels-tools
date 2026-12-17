@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Local business schema generator — Smart Web Funnels Tools</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../../assets/css/tools.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="../../index.html">Smart Web Funnels Tools</a>
+			<nav>
+				<a href="../../index.html">All tools</a>
+				<a class="live" href="https://smartwebfunnels.com/tools/local-business-schema-generator/" target="_blank" rel="noopener">Live preview</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="hero">
+		<div class="wrap">
+			<span class="tag">Local SEO</span>
+			<h1>Local business schema generator</h1>
+			<p>Fill in your business details and copy ready-made JSON-LD. Nothing you type leaves your browser.</p>
+		</div>
+	</section>
+
+	<section class="pad tool-sec">
+		<div class="wrap">
+			<div class="tool" data-tool="schema">
+				<form class="tool-in" onsubmit="return false">
+					<h2 class="tool-h"><span>1</span> About your business</h2>
+					<label>Business type
+						<select name="type">
+							<option>LocalBusiness</option>
+							<option>ProfessionalService</option>
+							<option>Plumber</option>
+							<option>Electrician</option>
+							<option>Dentist</option>
+							<option>Restaurant</option>
+							<option>CafeOrCoffeeShop</option>
+							<option>BeautySalon</option>
+							<option>HairSalon</option>
+							<option>RealEstateAgent</option>
+							<option>AccountingService</option>
+							<option>LegalService</option>
+							<option>AutoRepair</option>
+							<option>Store</option>
+						</select>
+					</label>
+					<div class="tool-row">
+						<label>Business name<input name="name" autocomplete="off"></label>
+						<label>Website address<input name="url" type="url" placeholder="https://"></label>
+					</div>
+					<label>Phone<input name="telephone" autocomplete="off"></label>
+					<h2 class="tool-h"><span>2</span> Where you work</h2>
+					<label>Street address <small>Leave blank if you travel to customers</small><input name="street" autocomplete="off"></label>
+					<div class="tool-row">
+						<label>Suburb or city<input name="city" autocomplete="off"></label>
+						<label>State
+							<select name="state">
+								<option value="">Choose</option>
+								<option>NSW</option><option>VIC</option><option>QLD</option><option>WA</option>
+								<option>SA</option><option>TAS</option><option>ACT</option><option>NT</option>
+							</select>
+						</label>
+					</div>
+					<label>Postcode<input name="postcode" inputmode="numeric" autocomplete="off"></label>
+					<label>Areas you serve <small>Separate with commas</small><input name="areas" autocomplete="off"></label>
+					<label>Opening hours <small>For example Mo-Fr 09:00-17:00</small><input name="hours" autocomplete="off"></label>
+				</form>
+				<div class="tool-out">
+					<h2 class="tool-h"><span>3</span> Copy your code</h2>
+					<div class="code">
+						<div class="code-bar"><span>JSON-LD</span><button type="button" class="tool-btn" data-copy>Copy code</button></div>
+						<pre tabindex="0"><code data-out></code></pre>
+					</div>
+					<p class="tool-fine">Paste it into the head of your home or contact page, then check it with Google's Rich Results Test.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="site-footer">
+		<div class="wrap">Working logic from <a href="https://smartwebfunnels.com/">smartwebfunnels.com</a> · <a href="https://smartwebfunnels.com/tools/local-business-schema-generator/">Open live tool</a></div>
+	</footer>
+	<script src="../../assets/js/tools.js"></script>
+</body>
+</html>

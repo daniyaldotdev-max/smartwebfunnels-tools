@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Website cost calculator — Smart Web Funnels Tools</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../../assets/css/tools.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="../../index.html">Smart Web Funnels Tools</a>
+			<nav>
+				<a href="../../index.html">All tools</a>
+				<a class="live" href="https://smartwebfunnels.com/website-cost-calculator/" target="_blank" rel="noopener">Live preview</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="hero">
+		<div class="wrap">
+			<span class="tag">Pricing</span>
+			<h1>Website cost calculator</h1>
+			<p>Get a starting price in Australian dollars from five quick questions.</p>
+		</div>
+	</section>
+
+	<section class="pad" aria-labelledby="calc-h">
+		<div class="wrap">
+			<h2 id="calc-h" class="screen-reader-text">Website cost calculator</h2>
+			<div class="calc" data-calc='{"starter":1800,"growth":4000,"care":[{"name":"Care Basic","price":99},{"name":"Care Growth","price":199},{"name":"Care Store","price":299}]}'>
+				<form class="calc-q" onsubmit="return false">
+					<fieldset>
+						<legend>How many pages do you need?</legend>
+						<label><input type="radio" name="pages" value="s" checked><span>Up to 5</span></label>
+						<label><input type="radio" name="pages" value="m"><span>6 to 15</span></label>
+						<label><input type="radio" name="pages" value="l"><span>More than 15</span></label>
+					</fieldset>
+					<fieldset>
+						<legend>Is this a new site or a redesign?</legend>
+						<label><input type="radio" name="site" value="new" checked><span>Brand new website</span></label>
+						<label><input type="radio" name="site" value="re"><span>Redesign of an existing site</span></label>
+					</fieldset>
+					<fieldset>
+						<legend>Will you sell online?</legend>
+						<label><input type="radio" name="sell" value="no" checked><span>No</span></label>
+						<label><input type="radio" name="sell" value="yes"><span>Yes, an online store</span></label>
+					</fieldset>
+					<fieldset>
+						<legend>Any custom features?</legend>
+						<label><input type="radio" name="extra" value="no" checked><span>No, standard pages and forms</span></label>
+						<label><input type="radio" name="extra" value="yes"><span>Bookings, memberships or integrations</span></label>
+					</fieldset>
+					<fieldset>
+						<legend>Who looks after it after launch?</legend>
+						<label><input type="radio" name="support" value="self" checked><span>We will</span></label>
+						<label><input type="radio" name="support" value="basic"><span>Basic care please</span></label>
+						<label><input type="radio" name="support" value="full"><span>It brings in daily leads or sales</span></label>
+					</fieldset>
+				</form>
+				<div class="calc-r" aria-live="polite">
+					<p class="calc-k">Your starting estimate</p>
+					<p class="calc-total" data-out="project">A$1,800</p>
+					<p class="calc-sub" data-out="plan"></p>
+					<dl>
+						<div><dt>Care plan</dt><dd data-out="care">None</dd></div>
+						<div><dt>First year, from</dt><dd data-out="year">A$1,800</dd></div>
+					</dl>
+					<p class="calc-note" data-out="note"></p>
+					<p class="calc-fine">This calculator is a guide based on published starting prices, not a quote. Domain, hosting and third-party tools are extra.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="site-footer">
+		<div class="wrap">Working logic from <a href="https://smartwebfunnels.com/">smartwebfunnels.com</a> · <a href="https://smartwebfunnels.com/website-cost-calculator/">Open live tool</a></div>
+	</footer>
+	<script src="../../assets/js/calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Website project brief builder — Smart Web Funnels Tools</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../../assets/css/tools.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="../../index.html">Smart Web Funnels Tools</a>
+			<nav>
+				<a href="../../index.html">All tools</a>
+				<a class="live" href="https://smartwebfunnels.com/tools/website-brief-builder/" target="_blank" rel="noopener">Live preview</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="hero">
+		<div class="wrap">
+			<span class="tag">Planning</span>
+			<h1>Website project brief builder</h1>
+			<p>Answer a few questions and download a clear brief for your web designer. Nothing is saved or sent.</p>
+		</div>
+	</section>
+
+	<section class="pad tool-sec">
+		<div class="wrap">
+			<div class="tool" data-tool="brief">
+				<form class="tool-in" onsubmit="return false">
+					<h2 class="tool-h"><span>1</span> Your business</h2>
+					<label>Business name<input name="Business" autocomplete="off"></label>
+					<label>What you do and where<textarea name="What we do" rows="2"></textarea></label>
+					<label>Who your customers are<textarea name="Our customers" rows="2"></textarea></label>
+					<h2 class="tool-h"><span>2</span> Your website</h2>
+					<label>The main thing it should achieve
+						<select name="Main goal">
+							<option value="">Choose</option>
+							<option>Get phone calls and enquiries</option>
+							<option>Take bookings</option>
+							<option>Sell products online</option>
+							<option>Show our work and build trust</option>
+						</select>
+					</label>
+					<label>Current website and what is wrong with it<textarea name="Current website" rows="2"></textarea></label>
+					<label>Pages you need <small>For example Home, About, Services, Contact</small><textarea name="Pages needed" rows="2"></textarea></label>
+					<label>Features you need <small>For example booking form, payments, blog</small><textarea name="Features" rows="2"></textarea></label>
+					<label>Websites you like, and why<textarea name="Examples we like" rows="2"></textarea></label>
+					<h2 class="tool-h"><span>3</span> Practical details</h2>
+					<label>Who will provide text and photos<input name="Text and photos" autocomplete="off"></label>
+					<div class="tool-row">
+						<label>Budget range<input name="Budget" autocomplete="off"></label>
+						<label>When you want it live<input name="Timing" autocomplete="off"></label>
+					</div>
+				</form>
+				<div class="tool-out tool-sticky">
+					<h2 class="tool-h"><span>4</span> Your brief</h2>
+					<div class="code code-text">
+						<div class="code-bar">
+							<span>Website brief</span>
+							<span class="code-actions">
+								<button type="button" class="tool-btn" data-copy>Copy</button>
+								<button type="button" class="tool-btn ghost" data-download>Download</button>
+							</span>
+						</div>
+						<pre tabindex="0"><code data-out></code></pre>
+					</div>
+					<p class="tool-fine">Send it to any web designer. Nothing you type is saved or sent.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="site-footer">
+		<div class="wrap">Working logic from <a href="https://smartwebfunnels.com/">smartwebfunnels.com</a> · <a href="https://smartwebfunnels.com/tools/website-brief-builder/">Open live tool</a></div>
+	</footer>
+	<script src="../../assets/js/tools-design.js"></script>
+</body>
+</html>

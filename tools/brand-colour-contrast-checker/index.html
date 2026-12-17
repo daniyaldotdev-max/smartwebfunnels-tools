@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Brand colour and contrast checker — Smart Web Funnels Tools</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../../assets/css/tools.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="../../index.html">Smart Web Funnels Tools</a>
+			<nav>
+				<a href="../../index.html">All tools</a>
+				<a class="live" href="https://smartwebfunnels.com/tools/brand-colour-contrast-checker/" target="_blank" rel="noopener">Live preview</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="hero">
+		<div class="wrap">
+			<span class="tag">Design</span>
+			<h1>Brand colour and contrast checker</h1>
+			<p>Check your colours are readable, pick a colour from your logo and copy a matching palette.</p>
+		</div>
+	</section>
+
+	<section class="pad tool-sec">
+		<div class="wrap">
+			<div class="tool" data-tool="colour">
+				<form class="tool-in" onsubmit="return false">
+					<h2 class="tool-h"><span>1</span> Choose your colours</h2>
+					<label class="drop drop-sm">
+						<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+						<span><b>Pick a colour from your logo</b><small>Optional. Your logo stays on your device.</small></span>
+						<input type="file" name="logo" accept="image/png,image/jpeg,image/webp">
+					</label>
+					<div class="cfield">
+						<span class="cl">Brand colour</span>
+						<div class="cin">
+							<input type="color" name="brand" value="#7c3aed" aria-label="Brand colour picker">
+							<input type="text" name="brand_hex" value="#7C3AED" maxlength="7" spellcheck="false" aria-label="Brand colour hex code">
+						</div>
+					</div>
+					<div class="cfield">
+						<span class="cl">Text colour</span>
+						<div class="cin">
+							<input type="color" name="text" value="#16122f" aria-label="Text colour picker">
+							<input type="text" name="text_hex" value="#16122F" maxlength="7" spellcheck="false" aria-label="Text colour hex code">
+						</div>
+					</div>
+					<div class="cfield">
+						<span class="cl">Background colour</span>
+						<div class="cin">
+							<input type="color" name="bg" value="#ffffff" aria-label="Background colour picker">
+							<input type="text" name="bg_hex" value="#FFFFFF" maxlength="7" spellcheck="false" aria-label="Background colour hex code">
+						</div>
+					</div>
+				</form>
+				<div class="tool-out">
+					<h2 class="tool-h"><span>2</span> Preview and results</h2>
+					<div class="swatch-page" data-page>
+						<p class="swatch-h">Your headline looks like this</p>
+						<p>Body text should be easy to read on a phone in bright sunlight.</p>
+						<span data-btn>Get a quote</span>
+					</div>
+					<ul class="checks" data-checks aria-live="polite"></ul>
+					<h3 class="tool-sub">Shades of your brand colour <small>Click one to copy</small></h3>
+					<div class="shades" data-shades></div>
+					<h3 class="tool-sub">CSS variables</h3>
+					<div class="code">
+						<div class="code-bar"><span>CSS</span><button type="button" class="tool-btn" data-copy>Copy CSS</button></div>
+						<pre tabindex="0"><code data-out></code></pre>
+					</div>
+					<p class="tool-fine">Ratios follow WCAG 2: 4.5:1 for normal text and 3:1 for large text.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="site-footer">
+		<div class="wrap">Working logic from <a href="https://smartwebfunnels.com/">smartwebfunnels.com</a> · <a href="https://smartwebfunnels.com/tools/brand-colour-contrast-checker/">Open live tool</a></div>
+	</footer>
+	<script src="../../assets/js/tools-design.js"></script>
+</body>
+</html>
